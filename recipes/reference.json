@@ -1,0 +1,6 @@
+{
+  "width":128, "batch":192, "horizon":3, "delay":2,
+  "policy_lr":0.00045, "q_lr":0.001, "tau":0.012, "beta0":0.4, "mixture":0.75,
+  "adam":"foreach", "loss":"square", "replay":"priority",
+  "updates":3, "lo_slots":3, "hi_slots":3, "noise":1.0, "bias":0, "priority":"td"
+}
